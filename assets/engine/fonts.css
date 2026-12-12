@@ -1,0 +1,52 @@
+@font-face{font-family:'Xiaolai SC';font-style:normal;font-weight:400;font-display:block;src:url(xiaolai.woff2) format('woff2')}
+@font-face{font-family:'Smiley Sans';font-style:normal;font-weight:400;font-display:block;src:url(smiley.woff2) format('woff2')}
+@font-face{font-family:'Neo XiHei';font-style:normal;font-weight:400;font-display:block;src:url(neoxihei.woff2) format('woff2')}
+@font-face {
+  font-family: 'Courier Prime';
+  font-style: italic;
+  font-weight: 400;
+  font-display: block;
+  src: url(courierprime-u-4n0q2lgwslOqpF_6gQ8kELawRZWMf6hPvhPQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Courier Prime';
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url(courierprime-u-450q2lgwslOqpF_6gQ8kELawFpWs39pvk.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Courier Prime';
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url(courierprime-u-4k0q2lgwslOqpF_6gQ8kELY7pMT-Dfq9PrNX0.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 500;
+  font-display: block;
+  src: url(oswald-TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYjMdZwl.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Oswald';
+  font-style: normal;
+  font-weight: 600;
+  font-display: block;
+  src: url(oswald-TK3IWkUHHAIjg75cFRf3bXL8LICs1_Fv40pKlN4NNSeSASz7FmlWHYjMdZwl.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* 换名和提示文案补的字（works-hub 生成） */
+@font-face{font-family:'Xiaolai SC';font-style:normal;font-weight:400;font-display:block;src:url(xiaolai-pz.woff2) format('woff2');unicode-range:U+79CB,U+4EA6,U+79BE,U+6682}
+
+/* 换名和提示文案补的字（works-hub 生成） */
+@font-face{font-family:'Smiley Sans';font-style:normal;font-weight:400;font-display:block;src:url(smiley-pz.woff2) format('woff2');unicode-range:U+79CB,U+4EA6,U+79BE,U+6682}
+
+/* 换名和提示文案补的字（works-hub 生成） */
+@font-face{font-family:'Neo XiHei';font-style:normal;font-weight:400;font-display:block;src:url(neoxihei-pz.woff2) format('woff2');unicode-range:U+79CB,U+4EA6,U+79BE,U+6682}

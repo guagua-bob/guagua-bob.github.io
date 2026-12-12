@@ -1,0 +1,92 @@
+/* 欣颖的设计手账 · page chrome (the journal itself is WebGL) */
+:root {
+  --desk: #2346d6;
+  --desk-deep: #18309f;
+  --paper: #f4efe2;
+  --ink: #232a4e;
+  --lime: #c8f53c;
+  --coral: #ff6a4d;
+  --hand: "Xiaolai SC", "PingFang SC", sans-serif;
+  --print: "Neo XiHei", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --mono: "Courier Prime", ui-monospace, monospace;
+  --ease: cubic-bezier(.2, .8, .2, 1);
+}
+* { box-sizing: border-box; }
+html { background: var(--desk); color: #fff; -webkit-font-smoothing: antialiased; }
+body { margin: 0; font-family: var(--print); background: var(--desk); }
+.mono { font-family: var(--mono); }
+a { color: inherit; }
+button { font: inherit; color: inherit; }
+
+#gl { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 100lvh; display: block; z-index: 0; touch-action: pan-y; }
+#spacer { position: relative; z-index: -1; width: 1px; pointer-events: none; }
+
+/* --------------------------------------------------------------- loading veil */
+.veil { position: fixed; inset: 0; z-index: 40; background: var(--desk); display: grid; place-items: center; transition: opacity 1.1s var(--ease) .15s, visibility 0s linear 1.3s; }
+.is-ready .veil { opacity: 0; visibility: hidden; }
+.veil__in { text-align: center; }
+.veil__t { margin: 0; font-family: var(--hand); font-size: clamp(26px, 3.2vw, 40px); letter-spacing: .04em; color: var(--paper); }
+.veil__s { margin: 10px 0 22px; font-size: 11px; letter-spacing: .22em; color: rgba(244, 239, 226, .7); }
+.veil__bar { display: block; width: 190px; height: 16px; margin: 0 auto; transform: rotate(-2deg); background: rgba(244, 239, 226, .12); clip-path: polygon(0 8%, 3% 0, 5% 14%, 8% 2%, 92% 0, 95% 12%, 97% 1%, 100% 10%, 99% 92%, 96% 100%, 94% 88%, 91% 100%, 8% 98%, 5% 86%, 3% 100%, 1% 90%); }
+.veil__bar i { display: block; height: 100%; width: 100%; transform-origin: 0 50%; background: repeating-linear-gradient(115deg, rgba(244,239,226,.92) 0 7px, rgba(200,245,60,.92) 7px 14px); animation: veil 1.6s var(--ease) infinite; }
+@keyframes veil { 0% { transform: scaleX(0); } 70% { transform: scaleX(1); } 100% { transform: scaleX(1); opacity: 0; } }
+
+/* --------------------------------------------------------------- header */
+.top { position: fixed; z-index: 20; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: space-between; padding: 18px 22px; pointer-events: none; }
+.top > * { pointer-events: auto; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; background: var(--desk); padding: 6px 14px 6px 8px; border-radius: 6px; box-shadow: 0 8px 22px -10px rgba(5, 15, 70, .6); }
+.brand__mark { width: 30px; height: 30px; filter: drop-shadow(0 2px 3px rgba(0, 0, 30, .35)); transform: rotate(-6deg); transition: transform .5s var(--ease); }
+.brand:hover .brand__mark { transform: rotate(4deg) scale(1.06); }
+.brand__t { display: flex; flex-direction: column; line-height: 1.15; }
+.brand__t b { font-family: var(--hand); font-weight: 400; font-size: 17px; letter-spacing: .04em; }
+.brand__t small { font-size: 10px; letter-spacing: .12em; opacity: .72; margin-top: 2px; }
+.nav { display: flex; align-items: center; gap: 6px; }
+.nav a { position: relative; text-decoration: none; font-family: var(--hand); font-size: 15px; padding: 7px 13px 6px; border-radius: 4px 4px 4px 4px; background: var(--desk); color: var(--paper); box-shadow: 0 8px 22px -10px rgba(5, 15, 70, .6); transition: background .3s, color .3s, transform .35s var(--ease); }
+.nav a:hover, .nav a:focus-visible { background: var(--paper); color: var(--desk); transform: translateY(-2px) rotate(-1.5deg); }
+.nav a.is-cta { background: var(--lime); color: var(--ink); }
+.nav a.is-cta:hover { background: var(--paper); }
+.snd { width: 34px; height: 32px; margin-left: 6px; display: grid; place-items: center; border: 0; border-radius: 4px; background: var(--desk); color: var(--paper); cursor: pointer; box-shadow: 0 8px 22px -10px rgba(5, 15, 70, .6); }
+.snd svg { width: 18px; height: 18px; }
+.snd[aria-pressed="false"] .w1, .snd[aria-pressed="false"] .w2 { opacity: .15; }
+.snd:hover { background: var(--desk-deep); }
+:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+
+/* --------------------------------------------------------------- hud */
+.hud { position: fixed; z-index: 20; left: 0; right: 0; bottom: 0; display: flex; justify-content: space-between; align-items: flex-end; padding: 16px 22px 18px; pointer-events: none; font-size: 11px; letter-spacing: .1em; color: rgba(244, 239, 226, .82); }
+.pg { margin: 0; }
+.hint { margin: 0; display: flex; align-items: center; gap: 8px; transition: opacity .6s; }
+.hint__k { font-family: var(--hand); letter-spacing: .02em; font-size: 13px; }
+.hint__arrow { width: 1px; height: 26px; background: rgba(244, 239, 226, .55); position: relative; overflow: hidden; }
+.hint__arrow::after { content: ""; position: absolute; left: 0; top: -40%; width: 1px; height: 40%; background: var(--lime); animation: drip 1.8s var(--ease) infinite; }
+@keyframes drip { to { top: 110%; } }
+.intro-on .hud, .intro-on .top { opacity: 0; }
+.top, .hud { transition: opacity .9s var(--ease); }
+
+.skip { position: fixed; z-index: 21; right: 22px; bottom: 18px; border: 0; background: rgba(244, 239, 226, .14); color: var(--paper); font-size: 11px; letter-spacing: .14em; padding: 8px 12px; border-radius: 4px; cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .5s; }
+.intro-on .skip { opacity: 1; pointer-events: auto; }
+.skip:hover { background: var(--paper); color: var(--desk); }
+
+/* --------------------------------------------------------------- cursor tip (a small label sticker) */
+.tip { position: fixed; z-index: 30; left: 0; top: 0; pointer-events: none; font-family: var(--hand); font-size: 13px; color: var(--ink); background: var(--paper); padding: 5px 9px 4px; border-radius: 3px; box-shadow: 0 6px 16px -6px rgba(10, 20, 70, .55); white-space: nowrap; opacity: 0; transition: opacity .2s; rotate: -2deg; }
+.tip.on { opacity: 1; }
+
+/* --------------------------------------------------------------- readable copy (sr-only while the journal renders) */
+.doc { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: normal; }
+.no-gl .doc { position: relative; width: auto; height: auto; clip: auto; overflow: visible; max-width: 720px; margin: 90px auto; padding: 0 20px; line-height: 1.8; }
+.no-gl #gl, .no-gl .veil, .no-gl .hud, .no-gl .skip { display: none; }
+
+@media (max-width: 760px) {
+  .top { padding: 12px 14px; }
+  .brand__t small { display: none; }
+  .nav a { display: none; }
+  .nav a.is-cta { display: inline-block; }
+  .hud { padding: 12px 14px 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .veil__bar i, .hint__arrow::after { animation: none; }
+}
+
+/* --------------------------------------------------------------- toast (copied / saved) */
+.toast { position: fixed; z-index: 35; left: 50%; bottom: 64px; transform: translate(-50%, 12px) rotate(-1.5deg); background: var(--lime); color: var(--ink); font-family: var(--hand); font-size: 15px; padding: 9px 16px 8px; border-radius: 4px; box-shadow: 0 12px 30px -12px rgba(5, 15, 70, .7); opacity: 0; pointer-events: none; transition: opacity .3s, transform .45s var(--ease); }
+.toast.on { opacity: 1; transform: translate(-50%, 0) rotate(-1.5deg); }
+
