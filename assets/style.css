@@ -1,0 +1,64 @@
+@font-face{font-family:pen;src:url(pen.ttf)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 37% 42%,#4868ef,transparent 73%),#2346d6;color:#232a4e;height:100dvh;overflow:hidden;font-family:pen,KaiTi,serif}
+body:before{content:"";position:fixed;inset:-10%;filter:blur(24px);background:repeating-conic-gradient(from 26deg at 0% 0%,#00115250 0deg 5deg,transparent 9deg 19deg),repeating-conic-gradient(from 140deg at 115% 100%,#02124a55 1deg 8deg,transparent 13deg 25deg);pointer-events:none}
+header,footer{position:absolute;left:3%;right:3%;height:9%;display:flex;justify-content:space-between;align-items:center;color:white;font:14px monospace;z-index:4}
+footer{bottom:0}
+a,button{color:inherit;cursor:pointer;font:inherit;text-decoration:none;background:none;border:0;padding:8px}
+header button,footer a{border:1px solid #fff8;border-radius:30px;padding:9px 18px}
+button:hover,footer a:hover{color:#c8f53c}
+main{position:absolute;inset:9% 0;display:grid;place-items:center;perspective:1700px}
+#book{position:absolute;width:1080px;height:680px;display:flex;transform:scale(var(--scale)) rotateX(6deg) rotateZ(-1deg);transform-origin:center;isolation:isolate}
+#book:before{content:"";position:absolute;inset:-12px -16px -22px;background:repeating-linear-gradient(30deg,#ff6a4d,#ff8061 2px,#f66945 3px);border-radius:26px;box-shadow:0 7px #ac3629,0 17px 20px #05103599,10px 45px 70px #10113688}
+section{position:relative;width:540px;background:linear-gradient(90deg,#b9996733,transparent 5%,transparent 84%,#aa855729 94%,#805f3b55),radial-gradient(#9d825855 .9px,transparent 1px) 0 0/19px 19px,#faf5e8;border-radius:16px 5% 2% 16px;box-shadow:0 2px #b4a081,0 4px #f6efdf,0 6px #bfa885,0 9px #efe6cd,0 12px #bea78a}
+.right{background-image:linear-gradient(90deg,#55320e66,#96784922 5%,transparent 14%,transparent 93%,#c0a17633),radial-gradient(#9d825855 .9px,transparent 1px);border-radius:5% 16px 16px 2%}
+section>*{position:absolute}
+.folio,small,.todo span{font: bold 15px 'Courier New';letter-spacing:1px}
+.folio{top:40px;left:50px;border-bottom:1px solid;width:425px;padding-bottom:10px}
+.folio span{float:right;font-size:32px;color:#f55d40;line-height:15px}
+.owner{top:110px;left:55px;font-size:30px;rotate:-4deg}
+.owner i{color:#f65d42;font-size:46px}
+h1{margin:0;left:49px;top:188px;rotate:-3deg;filter:drop-shadow(1px 2px 1px #633b1630)}
+h1 i,figure div{position:absolute;clip-path:polygon(2% 0,98% 1%,100% 24%,98% 56%,100% 83%,98% 100%,1% 96%,3% 72%,0 45%);transform-origin:left center;opacity:.93}
+.label{left:81px;top:356px;rotate:-3deg;background:#20233b;box-shadow:1px 3px 4px #33271955;color:white;letter-spacing:3px;padding:9px 21px;font:bold 20px 'Courier New',sans-serif}
+.intro{left:53px;top:435px;font-size:25px;line-height:1.65;white-space:nowrap}
+.intro span,.todo{background:linear-gradient(transparent 60%,#c8f53c 60% 90%,transparent 90%)}
+.tags{left:48px;top:558px;display:flex;gap:7px}
+.tags b{padding:7px 11px;font:16px sans-serif;background:#ffd658;rotate:-5deg}
+.tags b+b{background:#acdaf6;rotate:3deg}
+.tags b:last-child{background:#ffa28e;rotate:-2deg}
+.sticker{filter:drop-shadow(4px 0 white) drop-shadow(-4px 0 white) drop-shadow(0 4px white) drop-shadow(0 -4px white) drop-shadow(1px 5px 3px #42311b55)}
+.solen{width:131px;right:44px;bottom:30px;rotate:9deg}
+small{bottom:28px;left:51px;color:#796b60;font-size:13px}
+.today{left:59px;top:47px;font-size:48px;rotate:-4deg}
+em,figcaption{font:italic bold 24px 'Segoe Print',cursive;color:#274ec7}
+time{top:137px;left:55px;border:4px double;color:#d64b33;font:bold 24px monospace;rotate:-8deg;padding:7px 12px;opacity:.87;mask:repeating-radial-gradient(#000 1px,#0009 1.5px,#000 2px)}
+figure{margin:0;right:54px;top:63px;background:#fffefa;padding:12px 12px 17px;rotate:8deg;box-shadow:2px 6px 9px #49362055}
+figure img{width:204px;height:225px;object-fit:cover;object-position:center 32%}
+figcaption{text-align:center;font-size:20px}
+figure div{width:132px;height:37px;left:46px;top:-17px;rotate:-14deg;background:repeating-linear-gradient(45deg,#ffc838cc 0 6px,#ffe391cc 6px 12px)}
+figure div+div{left:171px;top:224px;width:92px;rotate:-48deg;background:radial-gradient(white 2px,transparent 2px) 0 0/12px 12px,#ff7458ce}
+.todo{top:348px;left:61px;font-size:34px;rotate:-3deg}
+nav{left:61px;top:408px;width:270px;font-size:24px}
+nav a{display:block;border-bottom:1px dashed #93816c88;line-height:35px}
+nav a:before{content:"□";padding-right:11px}
+nav a:hover{color:#2346d6}
+nav a:hover:before{content:"☑"}
+.rabbit{width:189px;right:24px;bottom:67px;rotate:9deg}
+.right small{left:auto;right:40px}
+:is(#stamp,[data-copy="stamp"]){left:96px;top:209px;width:98px;height:78px;border-radius:49%;background:radial-gradient(ellipse at 40% 40%,#fbd093,#a04c22);box-shadow:0 6px #99411d,0 12px #492520,6px 19px 12px #52310a66;z-index:5;touch-action:none}
+:is(#stamp,[data-copy="stamp"]) span{display:block;position:absolute;top:-10px;left:19px;width:60px;height:55px;border-radius:50%;font:34px/54px serif;color:#ffe1b2;background:radial-gradient(ellipse at 30% 20%,#ffb691,#e54a31 55%,#912815);box-shadow:0 5px #9c3219,0 19px 0 -9px #932913,0 27px 0 -7px #78251b}
+.hint{top:307px;left:129px;font-size:18px;rotate:7deg}
+.mark{font:58px serif;color:#dd482c;translate:-50% -50%;pointer-events:none;opacity:.79}
+#side{display:none}
+main{perspective:none;overflow:visible}
+#book:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:6;background:repeating-conic-gradient(from 131deg at -15% -30%,#23325b23 0deg 4deg,transparent 6deg 10deg,#23325b19 12deg 14deg,transparent 17deg 24deg);filter:blur(14px);mask-image:linear-gradient(140deg,black,transparent 46%)}
+body.opening header strong,body.opening footer{visibility:hidden}
+#music{background:#1735acdf}
+section{box-shadow:0 2px #c1ae91,0 4px #ece6d5,0 6px #bead92,0 9px #e0d8c4,0 12px #baad99,0 15px #d2c7b6,0 18px #ae9f8d}
+figure{rotate:4deg}
+.tags b{border-radius:25px;background:#2547d6;color:white}
+.tags b+b{background:#c8f53c;color:#232a4e}
+.tags b:last-child{background:#ff694c;color:white}
+@media(max-aspect-ratio: 1/1){#side{display:block}header,footer{font-size:12px}.right{display:none}#book{width:540px}.next .right{display:block}.next .left{display:none}header button,footer a{padding:8px}}
+
