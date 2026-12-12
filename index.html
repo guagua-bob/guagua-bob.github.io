@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>周欣颖的设计手账 · UI & UX</title>
+<link rel="stylesheet" href="assets/engine/fonts.css">
+<link rel="stylesheet" href="assets/engine/layout.css">
+<style>
+dialog{background:#f4efe2;color:#232a4e;border:none;border-radius:6px;max-width:92vw;max-height:88dvh;padding:0 22px 22px;font:20px/1.6 var(--hand)}
+dialog::backdrop{background:#030e45b0;backdrop-filter:blur(8px)}
+dialog img{display:block;max-height:73dvh;max-width:83vw;margin:auto;cursor:zoom-in}
+dialog img.big{max-height:none;max-width:none;cursor:zoom-out}
+dialog button{position:sticky;top:0;left:100%;display:block;cursor:pointer;background:#2346d6;color:white;border:none;width:36px;height:36px}
+dialog article{max-width:375px}
+dialog a{color:#2346d6}
+html:has(dialog[open]){overflow:hidden}
+.brand__mark{background:linear-gradient(90deg,#ff694b 22%,#fff4d6 22%);width:22px;height:27px;border-radius:3px;color:#2346d6;text-align:center;line-height:24px}
+.intro-on .top{opacity:1}
+.intro-on .brand,.intro-on .nav a{visibility:hidden}
+.hud button{cursor:pointer;pointer-events:auto;background:none;border:0}
+.hud button:hover{color:#c8f53c}
+@media(max-width:720px){.brand__t small{display:none}.nav a:first-child{display:block}.brand__t b{font-size:13px}.brand{padding:5px}.hud{font-size:9px}.hint__arrow{display:none}}
+</style>
+<link rel="stylesheet" href="assets/entry.css">
+<body>
+<script src="assets/music.js"></script>
+<canvas id="gl" aria-label="3D 设计手账，滚动或使用方向键翻页"></canvas><div id="spacer"></div>
+<div class="veil"><div class="veil__in"><p class="veil__t">周欣颖的设计手账</p><p class="veil__s mono">DESIGN JOURNAL · 2025—2029</p><span class="veil__bar"><i></i></span></div></div>
+<header class="top">
+<a class="brand" data-go="top" href="#top"><span class="brand__mark">≡</span><span class="brand__t"><b>欣颖的设计手账</b><small class="mono">Xinying's Design Journal · 2025–2029</small></span></a>
+<nav class="nav"><a data-go="work" href="#work">作品</a><a data-go="exp" href="#exp">经历</a><a data-go="ability" href="#ability">能力</a><a class="is-cta" data-go="contact" href="#contact">联系我</a>
+<button class="snd" id="snd" aria-label="切换声音"><svg viewBox="0 0 24 24"><path d="M3 9H8L14 4V20L8 15H3Z" fill="currentColor"/><path class="w1" d="M16 8Q20 12 16 16" fill="none" stroke="currentColor" stroke-width="2"/><path class="w2" d="M19 5Q25 12 19 19" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></nav>
+</header>
+<footer class="hud mono"><p class="pg" id="pg"></p><p class="hint"><button id="prev" aria-label="上一页">←</button><button id="next" class="hint__k">滚动 翻页</button><span class="hint__arrow"></span></p></footer>
+<button class="skip" id="skip">快进开场 ↗</button><div id="tip" class="tip"></div>
+<article class="doc"><h1>周欣颖 · 产品体验设计师</h1><p>福州大学产品设计，2029 届。游鸭 APP 改版、PP 语音活动、SOLEN 盲盒与视觉练习。</p><a href="reader.html?rm">打开键盘阅读版</a><a href="周欣颖-求职简历.pdf" download>下载简历</a><a href="mailto:548311745@qq.com">548311745@qq.com</a></article>
+<dialog><button aria-label="关闭">×</button><div id="viewer"></div></dialog>
+<script src="assets/engine/three.min.js"></script>
+<script src="assets/engine/core.js"></script>
+<script src="assets/engine/post.js"></script>
+<script src="assets/engine/stage.js"></script>
+<script src="assets/engine/book.js"></script>
+<script src="assets/engine/pagetex.js"></script>
+<script src="assets/engine/items.js"></script>
+<script src="assets/engine/objects.js"></script>
+<script src="assets/tiles.js"></script>
+<script src="assets/engine/pictures.js"></script>
+<script src="assets/engine/sound.js"></script>
+<script src="assets/engine/hero.js"></script>
+<script src="assets/engine/content.js"></script>
+<script src="assets/chapters.js"></script>
+<script src="assets/engine/main.js"></script>
+</body></html>

@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>周欣颖 · 设计手账</title>
+<link rel="stylesheet" href="assets/engine/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/journal.css">
+<link rel="stylesheet" href="assets/entry.css">
+<body>
+<script src="assets/music.js"></script>
+<header><strong>✳　XINYING　 /　设计手账</strong><div class="quick"><button data-go="2">作品</button><button data-go="1">经历</button><button data-go="7">能力</button><button data-go="9">联系我</button></div><button id="music">♫　关闭声音</button></header>
+<main><div id="book">
+<section class="left">
+<div class="folio">DESIGN JOURNAL　 /　 VOL. 01 <span>✳</span></div>
+<div class="owner">本手账属于 <i>↘</i></div>
+<h1 aria-label="周欣颖"></h1>
+<div class="label" data-in="3.25">产品体验设计师　/　UI · UX</div>
+<div class="intro">我是周欣颖，一个认真研究体验，<br>也喜欢制造<span>惊喜</span>的设计师。</div>
+<div class="tags"><b data-in="3.7">交互设计</b><b data-in="3.9">界面设计</b><b data-in="4.1">IP 设计</b></div>
+<img class="solen sticker" data-in="4.55" src="assets/solen/白日梦.png" alt="SOLEN 白日梦">
+<small>FUZHOU UNIVERSITY　·　2029</small>
+</section>
+<section class="right">
+<div class="today">今日 <em>Today!</em></div>
+<time data-in="2.15"></time>
+<figure data-in="1.05"><img src="assets/portrait.webp" alt="周欣颖"><figcaption>Hi, I'm Xinying ♡</figcaption><div data-in="1.85"></div><div data-in="2.05"></div></figure>
+<div class="todo">今日待办 <span>TO DO</span></div>
+<nav><button data-go="1">认识一下周欣颖</button><button data-go="3">看游鸭的体验改版</button><button data-go="4">翻翻运营和 IP 设计</button><button data-go="9">找我聊聊！</button></nav>
+<img class="rabbit sticker" data-in="4.8" src="assets/rabbit.webp" alt="PP 语音滑板兔">
+<button id="stamp" aria-label="拿起印章"><span>✿</span></button>
+<div class="hint">↖ 点我盖章</div>
+<small>01　/　10</small>
+</section></div></main>
+<footer><button id="again">↻ 重播开场</button><button id="prev">← 上一页</button><output aria-live="polite"></output><button id="next">下一页 →</button><button id="ink">✿ 盖章</button></footer>
+<template id="chapters">
+<section><h2>你好，我是欣颖。</h2>
+<div class="profile"><img src="assets/portrait.webp" alt="周欣颖"><b>周欣颖<br>产品体验设计师</b><p>福州大学 · 产品设计<br>2025 入学 / 2029 届</p></div>
+<p>做设计之前，我喜欢先找出让人停下来的那一步：选项太多，还是少了一句确认？</p>
+<p>在游鸭，我梳理从找地陪到确认预约的路径。在 PP 语音，我把任务进度和奖励做成看得见的反馈。</p>
+<button class="action" data-go="3">翻到游鸭改版 →</button></section>
+<section><h2>课本之外</h2><h3>01　从店铺里观察选择</h3>
+<p>独立运营电商店铺时，我负责商品视觉、详情页信息架构和用户咨询。顾客反复问的问题，提醒我哪些信息需要更早出现。</p>
+<h3>02　把活动讲清楚</h3><p>在学院文娱部门参与舞台活动，制作线上线下宣传物料，同时担任班级团支书。</p>
+<div class="memo">2025 学期奖学金<br>绩点前 10%　／　福州大学</div><a class="action" download href="周欣颖-求职简历.pdf">下载求职简历 ↓</a></section>
+<section><h2>从一个问题开始</h2><p>先看产品体验，或直接翻到你感兴趣的作品。</p>
+<button class="sample" data-go="3"><img src="assets/case4.webp" alt="">01　游鸭 APP <small>UX 改版　→</small></button>
+<button class="sample purple" data-go="4"><img src="assets/dj.webp" alt="">02　PP 语音 <small>运营活动　→</small></button></section>
+<section><h2>换一种表达</h2><p>从角色的服装和表情，到一张海报里的光。</p>
+<button class="sample pink" data-go="5"><img src="assets/solen/出逃.png" alt="">03　SOLEN <small>盲盒 IP　→</small></button>
+<button class="sample" data-go="6"><img src="assets/case75.webp" alt="">04　日常练习 <small>视觉探索　→</small></button></section>
+<section><h2>游鸭 · 找到合适的人</h2><sub>UX 设计　/　2026.10 — 12</sub>
+<p>用户带着目的地来，却要先在首页找入口。把搜索和关键筛选条件提前，减少反复浏览与比较。</p>
+<button class="print compare" data-zoom><img src="assets/after.webp" alt="游鸭搜索入口改版后"></button>
+<div class="tabs"><button data-compare="before">改版前</button><button class="active" data-compare="after">改版后</button><button data-case="14">看对照原图 ↗</button></div>
+<p class="caption" id="reason">把目的地搜索放在第一步，先确定去哪儿。</p></section>
+<section><h2>从筛选到确认</h2><p>先比较报价、次数与服务，再用订单信息卡核对行程。点击小样放大查看。</p>
+<div class="duo"><button data-case="16"><img src="assets/case16.webp" alt="筛选条件">01　服务标签 ↗</button><button data-case="18"><img src="assets/case18.webp" alt="确认反馈">02　确认反馈 ↗</button></div>
+<div class="memo">行程方案定制 · 改版前后对比<br><strong>+25%</strong>　下单转化率</div>
+<button class="action" data-lock>查看完整改版过程 ↗</button></section>
+<section><h2>PP 语音 · 能量漫游季</h2><sub>UI 设计　/　2026.06 — 07</sub>
+<div class="poster"><button data-case="55"><img src="assets/case55.webp" alt="能量漫游季主视觉"></button><img src="assets/pilot.webp" alt="太空兔"></div>
+<p>暑期活动要让用户知道今天能做什么、还有多久能拿到奖励。我把签到、任务和奖励串成一次太空漫游。</p></section>
+<section><h2>一张登船票</h2><button class="print" data-zoom><img src="assets/case58.webp" alt="活动视觉推导"></button>
+<button class="ticket" id="tear">ENERGY　/　PASS　✂　撕下副券</button>
+<p id="reward">从兔子、星球到能量条，用同一套视觉线索连接活动入口和任务反馈。</p>
+<button class="action" data-lock>查看完整活动方案 ↗</button></section>
+<section><h2>SOLEN · 情绪收藏</h2><sub>IP 设计　/　2026.02 — 03</sub>
+<div class="box"><button data-zoom><img src="assets/solen/白日梦.png" alt="白日梦"></button></div>
+<p class="caption" id="mood">02　白日梦　／　星星帽、暖黄耳机与条纹衫</p></section>
+<section><h2>今天是哪一种心情？</h2><p>保留粉色头发、耳机和低垂的眼睛，改变衣服的材质与配色，看看同一个角色的六种状态。</p>
+<div id="collection"></div><button class="action" id="inspect">查看所选角色 ↗</button></section>
+<section><h2>一日一张 · 视觉练习</h2><p>把日常里的甜品拆成颜色、光影和形状。试着只改变背景色，观察主体的轻重。</p>
+<button class="print develop"><img src="assets/case75.webp" alt="色彩与光影练习">点击显影 · 再点放大</button></section>
+<section><h2>让画面甜一点</h2><button class="print develop"><img src="assets/case76.webp" alt="甜品界面设计">点击显影 · 再点放大</button><p>把海报里的浅色、柔光和圆润形状带进界面，让商品图片成为浏览的起点。</p></section>
+<section><h2>我的设计工具袋</h2><p>先梳理问题，再画出可以验证的界面。</p>
+<details open><summary>01　需求梳理</summary><p>用 GPT、Gemini 辅助归纳反馈，按场景和任务整理问题，回到原始反馈逐项核对。</p></details>
+<details><summary>02　交互与原型</summary><p>用 Figma 画用户路径、状态和组件，借助 Codex 制作可交互的原型，检查操作是否顺畅。</p></details>
+<details><summary>03　视觉与动态</summary><p>用 Photoshop 处理图片和视觉合成，通过 Flow、Weave 探索动态表达。</p></details></section>
+<section><h2>掀开这张硫酸纸</h2><div class="vellum"><img src="assets/guitar.webp" alt="吉他兔"><p>我喜欢有性格的视觉，也在意用户能不能顺利走到下一步。</p><button aria-expanded="false">从一个想法<br>到一次点击　↗</button></div><button class="action" data-go="8">去贴一张贴纸 →</button></section>
+<section><h2>撕一张，贴一张</h2><p>点选贴纸，把它送到右页。拖动调整位置，双击移除。保存时只导出拼贴画布。</p><div id="tray"></div><button class="action" id="play">去拼贴 →</button></section>
+<section><h2>你的这一页</h2><canvas width="1230" height="1200" aria-label="贴纸拼贴画布"></canvas><div class="tabs"><button id="undo">撤销</button><button id="clear">清空</button><button class="active" id="save">保存 PNG ↓</button></div></section>
+<section><h2>谢谢你翻到这里。</h2><div class="letter">你好！<br><br>我是周欣颖，福州大学产品设计专业 2029 届学生，正在寻找 UI / UX 设计机会。<br><br>如果你想了解更多项目细节，或是聊聊团队正在解决的问题，欢迎联系我。<br><br>周欣颖　♡</div>
+<a class="action" download href="周欣颖-求职简历.pdf">下载求职简历 ↓</a></section>
+<section><h2>来聊聊吧！</h2><div class="contact"><img src="assets/wechat.png" alt="微信二维码"><p>微信　Libzhongxxun</p><a href="mailto:548311745@qq.com">548311745@qq.com ↗</a><a href="tel:13858982799">138 5898 2799 ↗</a></div><button class="action" data-go="2">回到作品目录 ↗</button></section>
+</template>
+<dialog><button id="close" aria-label="关闭">×</button><div id="viewer"></div></dialog>
+<script src="assets/home.js"></script><script src="assets/journal.js"></script><script src="assets/tiles.js"></script><script src="assets/play.js"></script></html>
